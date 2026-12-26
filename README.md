@@ -13,6 +13,22 @@ My projects focus on local execution, reproducible workflows, privacy-conscious 
 
 ---
 
+## 🎞️ One Last Delivery · 最后一单
+
+[![A yellow mail boat approaches a moonlit island and delivers a letter](portfolio/one-last-delivery.jpg)](https://raw.githubusercontent.com/wenye12911518/wenye12911518/main/portfolio/004A_LastDelivery.mp4)
+
+**[Watch or download the short · 观看或下载原片](https://raw.githubusercontent.com/wenye12911518/wenye12911518/main/portfolio/004A_LastDelivery.mp4)** · 24 s · 1080 × 1920 · MP4 · 36 MB
+
+Just one more delivery before bed. Three mailbox chimes later, the alarm goes off.
+
+睡前再送最后一单。三声信箱铃响过，闹钟也响了。
+
+An independent, AI-assisted 2D animation with simulated gameplay, synthesized English dialogue, English captions and original sound design.
+
+独立动画练习，采用 AI 辅助制作。游戏画面为原创模拟动画，配有合成英语对白、英文字幕和原创音效。
+
+---
+
 ## 🚀 Featured Open Source Projects
 
 ### [🛠️ Codex Practical Skills](https://github.com/wenye12911518/codex-practical-skills)
