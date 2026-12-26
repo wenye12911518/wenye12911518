@@ -1,16 +1,159 @@
-## Hi there 👋
+# 👋 Hi, I'm Years What
 
-<!--
-**wenye12911518/wenye12911518** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Open-source maintainer · Python developer · AI-assisted workflows**
 
-Here are some ideas to get you started:
+I build practical tools for software releases, video analytics and automated video generation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My projects focus on local execution, reproducible workflows, privacy-conscious processing and verifiable results.
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-Video-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+---
+
+## 🚀 Featured Open Source Projects
+
+### [🛠️ Codex Practical Skills](https://github.com/wenye12911518/codex-practical-skills)
+
+[![Tests](https://github.com/wenye12911518/codex-practical-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/wenye12911518/codex-practical-skills/actions/workflows/tests.yml)
+![License](https://img.shields.io/github/license/wenye12911518/codex-practical-skills)
+
+A collection of four practical Codex skills and supporting Python scripts for open-source maintainers.
+
+- Privacy and sensitive information checks
+- Third-party license inventory and review
+- Release manifest generation and verification
+- Local release packaging and extraction testing
+
+The tools help developers inspect release candidates before publishing their source code.
+
+[Repository](https://github.com/wenye12911518/codex-practical-skills) · [English Documentation](https://github.com/wenye12911518/codex-practical-skills/blob/main/README_EN.md) · [Case Study](https://github.com/wenye12911518/codex-practical-skills/blob/main/CASE_STUDY.md)
+
+---
+
+### [📊 Viral Lens](https://github.com/wenye12911518/viral-lens)
+
+[![Tests](https://github.com/wenye12911518/viral-lens/actions/workflows/tests.yml/badge.svg)](https://github.com/wenye12911518/viral-lens/actions/workflows/tests.yml)
+![License](https://img.shields.io/github/license/wenye12911518/viral-lens)
+
+An offline video analytics toolkit that turns raw performance data into structured insights and storyboards.
+
+- CSV and JSON data analysis
+- Historical performance benchmarking
+- Anomaly detection and engagement metrics
+- HTML reports and JSON storyboard export
+
+Runs locally using the Python standard library. No API keys required.
+
+[Repository](https://github.com/wenye12911518/viral-lens) · [English Documentation](https://github.com/wenye12911518/viral-lens/blob/main/README_EN.md)
+
+---
+
+### [🎬 Scene Reel](https://github.com/wenye12911518/scene-reel)
+
+[![Tests](https://github.com/wenye12911518/scene-reel/actions/workflows/tests.yml/badge.svg)](https://github.com/wenye12911518/scene-reel/actions/workflows/tests.yml)
+![License](https://img.shields.io/github/license/wenye12911518/scene-reel)
+
+A local Python and FFmpeg video rendering toolkit for data-driven videos.
+
+- JSON-based storyboard rendering
+- Animated data visualization
+- Automatic subtitle generation
+- Portrait and landscape video output
+- Preview image generation
+
+Works with storyboards exported from Viral Lens.
+
+[Repository](https://github.com/wenye12911518/scene-reel) · [English Documentation](https://github.com/wenye12911518/scene-reel/blob/main/README_EN.md)
+
+---
+
+## 🔗 How My Projects Work Together
+
+```mermaid
+flowchart TD
+    A[Codex Practical Skills] --> B[Release verification]
+    B --> C[Viral Lens]
+    B --> D[Scene Reel]
+    E[CSV / JSON Data] --> C
+    C --> F[Analytics and Storyboard]
+    F --> D
+    D --> G[MP4 Video + Subtitles]
+```
+
+## 🧪 Reproducible Release Verification
+
+I used Codex Practical Skills to package and verify two of my other open-source projects.
+
+| Project | Automated Tests | Result |
+| --- | ---: | --- |
+| Codex Practical Skills | 12 | ✅ Passed |
+| Viral Lens | 10 | ✅ Passed |
+| Scene Reel | 6 | ✅ Passed |
+| **Total** | **28** | **✅ Passed** |
+
+Both release archives were extracted and tested locally.
+
+Using fictional sample data, Viral Lens calculated a 5% save rate from 41 saves and 820 views. Scene Reel then rendered the result as a four-second captioned video.
+
+All three repositories include GitHub Actions workflows.
+
+**[View the reproducible case study →](https://github.com/wenye12911518/codex-practical-skills/blob/main/CASE_STUDY.md)**
+
+---
+
+## 💻 Technologies
+
+| Area | Tools |
+| --- | --- |
+| Programming | Python, PowerShell |
+| AI-assisted development | Codex, Agent Skills |
+| Automation | GitHub Actions, Git |
+| Video processing | FFmpeg, Pillow |
+| Data processing | CSV, JSON, HTML |
+| Testing | Python unittest, archive verification |
+
+---
+
+## 🌱 Current Interests
+
+- Open-source maintainer productivity
+- Practical AI coding workflows
+- Automated release verification
+- Privacy-conscious developer tools
+- Video analytics and visualization
+- Reproducible local automation
+
+---
+
+## 🤝 Contributions
+
+Bug reports, reproducible examples, documentation improvements and pull requests are welcome.
+
+Please use the Issues section of the relevant repository to report problems or suggest improvements.
+
+---
+
+## 🇨🇳 关于我
+
+你好，我是 Years What，一名开源项目维护者。
+
+我主要使用 Python 和 AI 编程工具开发实用软件，关注本地运行、自动化工作流、数据隐私和可复现的测试。
+
+### 我的开源项目
+
+| 项目 | 功能 |
+| --- | --- |
+| [Codex Practical Skills](https://github.com/wenye12911518/codex-practical-skills) | Codex 技能、隐私检查、许可证核查、自动化发布验证 |
+| [Viral Lens](https://github.com/wenye12911518/viral-lens) | 视频数据分析、历史基准比较、异常识别、分镜导出 |
+| [Scene Reel](https://github.com/wenye12911518/scene-reel) | 自动化视频生成、动态数据展示、字幕及预览图生成 |
+
+三个项目均采用 MIT 开源许可证，提供中英文文档及自动化测试。
+
+欢迎提交 Issue、反馈使用体验或参与代码贡献。
+
+---
+
+**Build practical tools. Test real workflows. Share reproducible results.**
