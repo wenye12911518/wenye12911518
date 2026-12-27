@@ -29,6 +29,22 @@ An independent, AI-assisted 2D animation with simulated gameplay, synthesized En
 
 ---
 
+## 🎞️ Centrifugal Pump · 单级离心泵
+
+https://github.com/user-attachments/assets/a2050ca6-43cf-4f41-a3d2-87677fdf92db
+
+**[Download in Full HD · 下载高清原片](https://raw.githubusercontent.com/wenye12911518/wenye12911518/main/portfolio/Centrifugal_Pump_EN_Narrated.mp4)** · 15 s · 1920 × 1080 · MP4 · 11 MB
+
+The casing slides away to reveal the impeller. A close-up shows how six curved vanes direct fluid outward before the pump comes back together.
+
+泵壳移开，露出内部的叶轮。特写展示六片弧形叶片如何将液体推向外缘，随后各部件依次复位。
+
+An AI-assisted 3D animation made in Blender with synthesized English narration and original mechanical sound effects.
+
+使用 Blender 制作的 AI 辅助三维动画，配有合成英文旁白和原创机械音效。
+
+---
+
 ## 🚀 Featured Open Source Projects
 
 ### [🛠️ Codex Practical Skills](https://github.com/wenye12911518/codex-practical-skills)
