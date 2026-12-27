@@ -15,9 +15,9 @@ My projects focus on local execution, reproducible workflows, privacy-conscious 
 
 ## 🎞️ One Last Delivery · 最后一单
 
-[![A yellow mail boat approaches a moonlit island and delivers a letter](portfolio/one-last-delivery.jpg)](https://raw.githubusercontent.com/wenye12911518/wenye12911518/main/portfolio/004A_LastDelivery.mp4)
+https://github.com/user-attachments/assets/86a85f3d-d48c-4474-aa14-c02d0225aaeb
 
-**[Watch or download the short · 观看或下载原片](https://raw.githubusercontent.com/wenye12911518/wenye12911518/main/portfolio/004A_LastDelivery.mp4)** · 24 s · 1080 × 1920 · MP4 · 36 MB
+**[Download in Full HD · 下载高清原片](https://raw.githubusercontent.com/wenye12911518/wenye12911518/main/portfolio/004A_LastDelivery.mp4)** · 24 s · 1080 × 1920 · MP4 · 36 MB
 
 Just one more delivery before bed. Three mailbox chimes later, the alarm goes off.
 
