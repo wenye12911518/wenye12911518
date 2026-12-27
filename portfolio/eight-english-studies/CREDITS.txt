@@ -1,0 +1,91 @@
+EIGHT ENGLISH STUDIES  /  八段代码动画
+Video Code Studio  ·  88 seconds  ·  1920 × 1080  ·  30 fps  ·  Stereo
+
+00:00    One Turn
+00:12    An Orbit in Time
+00:24    Inside the Lens
+00:36    A Circle in Motion
+00:48    One Perfect Circle
+01:08    Signal
+01:16    Reading the Numbers
+01:22    Field Test
+
+PRODUCTION  /  制作说明
+
+A personal portfolio of eight code-driven animation studies. Codex assisted
+with programming, animation, editing and verification. OpenAI Sound
+generated seven instrumental cues and the paper Foley in the final study.
+The final two studies visualize simulated data. No client metrics or
+third-party film footage appear in this reel.
+
+本片收录八段个人动画练习。Codex 辅助编程、动画制作、剪辑与校验。
+七段器乐配乐与末章的纸张拟音由 OpenAI Sound 生成。
+最后两章使用模拟数据，未使用客户指标或第三方影片片段。
+
+TOOLS AND ATTRIBUTION  /  工具及归属
+
+One Turn
+  HyperFrames, © 2026 HeyGen, Inc. (Apache-2.0)
+  https://github.com/heygen-com/hyperframes
+  GSAP 3.15.1, © 2026 GreenSock, by Jack Doyle (GSAP Standard License)
+  https://gsap.com/standard-license
+
+An Orbit in Time
+  React and React DOM (MIT), Remotion Player 4.0.551, © 2026 Remotion.
+  Produced as a local evaluation of Remotion Player.
+  https://github.com/facebook/react
+  https://www.remotion.dev/license
+
+Inside the Lens
+  Blender 4.5.3 / Cycles, with an original animated lens assembly
+  https://www.blender.org/about/license/
+  Nano Code2Video workflow, © 2026 NVIDIA CORPORATION & AFFILIATES (Apache-2.0)
+  https://github.com/NVlabs/nanolize
+  Scene inspection via MCP for Blender, Siddharth Ahuja (GPL-3.0-or-later)
+  https://github.com/ahujasid/mcp-for-blender
+
+A Circle in Motion
+  Manim Community 0.22.1 (MIT) and Cairo
+  https://github.com/ManimCommunity/manim
+
+One Perfect Circle
+  Arc Film, © 2026 arc-film contributors (MIT)
+  https://github.com/flowith-ai/arc-film
+
+Signal
+  EffectCraft 0.26.0, © 2026 ArtCraft Team and EffectCraft contributors
+  (MIT OR Apache-2.0)
+  https://github.com/storytold/effectcraft
+
+Reading the Numbers and Field Test
+  Viral Lens and Scene Reel, © 2026 respective contributors (LicenseRef-MITNC-1.0)
+  https://github.com/wenye12911518/viral-lens
+  https://github.com/wenye12911518/scene-reel
+  Viral Finder and Viral Remix, © 2026 Eric (@LiEvancool) (MIT)
+  https://github.com/Li-Evan/viral-remix-skill
+  Original bookmark side panels with @napi-rs/canvas (MIT)
+  https://github.com/Brooooooklyn/canvas
+
+Editing and quality control with FFmpeg and ffprobe
+https://www.ffmpeg.org/legal.html
+
+On-screen type includes Inter, JetBrains Mono, Noto Serif, Arial and Consolas.
+No font files, third-party software or model weights are distributed here.
+
+© 2026 Respective rights holders, where applicable. The licenses above
+identify the production tools. They do not grant a license to reuse this
+film, its soundtrack or the preview. No third-party endorsement is implied.
+
+各权利人保留其依法享有的权利。以上工具许可仅说明制作工具的授权来源。
+影片、声音与预览图的再利用须另行核实权限。
+
+GitHub edition  /  GitHub 发布版
+The picture was re-encoded in Full HD for distribution. The original AAC
+soundtrack and all eight chapter markers were retained.
+发布版保持原分辨率，画面重新编码，原 AAC 音轨和八个章节完整保留。
+
+Published MP4 SHA-256
+ac85d308d96d037f25be5888b211a210ede714e5aff006aae45a7bafba13b7a5
+
+Local source master SHA-256
+d943bfff2687e7ddf6a0f42ca23d3d595413e038f3426aafda25638895be70e2
